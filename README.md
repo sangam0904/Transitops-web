@@ -121,3 +121,8 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+# Deployed link 
+
+https://opulse-suite.lovable.app/dashboard
+
+click and see the website ..
